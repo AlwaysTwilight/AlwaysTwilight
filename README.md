@@ -8,99 +8,22 @@
 
 ## 🎮 Character sheet
 
-```yaml
-name:        Raj Sahoo
-class:       AI/ML Developer
-level:       2            # years shipping to production
-guild:       ConstructMind.ai
-past_guilds: [myOnsite Healthcare]
-party:       mentored 10 interns
-main_weapon: Python
-special_move: "agent, but with guardrails"
-weakness:    "just one more experiment"
-```
+<p align="center"><img src="assets/sheet.svg" alt="Character sheet" width="100%"></p>
 
 ## 🗺️ Quest log
 
-| | Quest | Mission | Difficulty | Status |
-|---|---|---|---|---|
-| 🏹 | **[The Market Oracle](https://trade-algp.vercel.app)** | Predict NSE stocks, then paper trade them | ★★★★★ | In progress |
-| 📚 | **[The Librarian](https://github.com/AlwaysTwilight/Enterprise_RAG_System)** | A full RAG pipeline from free parts | ★★★★☆ | Cleared |
-| 🛡️ | **[The Gatekeeper](https://github.com/AlwaysTwilight/DevMemory)** | Stop secrets from ever being pushed | ★★★★☆ | Cleared |
-| 🌿 | **[The Plant Doctor](https://github.com/AlwaysTwilight/Plant-Disease-Detection)** | Spot 38 leaf diseases with a CNN | ★★★☆☆ | Cleared |
-| 🤟 | **[The Interpreter](https://github.com/AlwaysTwilight/sign-language-detection)** | Read hand signs from a camera | ★★★☆☆ | Cleared |
-| 🎛️ | **[The Hardware Dungeon](https://github.com/AlwaysTwilight/Spotify_Board)** | A C++ board project on an ESP32 | ★★★☆☆ | Explored |
+<p align="center">
+<a href="https://trade-algp.vercel.app"><img src="assets/quest-market.svg" alt="The Market Oracle" width="49%"></a>
+<a href="https://github.com/AlwaysTwilight/Enterprise_RAG_System"><img src="assets/quest-librarian.svg" alt="The Librarian" width="49%"></a>
+<a href="https://github.com/AlwaysTwilight/DevMemory"><img src="assets/quest-gatekeeper.svg" alt="The Gatekeeper" width="49%"></a>
+<a href="https://github.com/AlwaysTwilight/Plant-Disease-Detection"><img src="assets/quest-plant.svg" alt="The Plant Doctor" width="49%"></a>
+<a href="https://github.com/AlwaysTwilight/sign-language-detection"><img src="assets/quest-interpreter.svg" alt="The Interpreter" width="49%"></a>
+<a href="https://github.com/AlwaysTwilight/Spotify_Board"><img src="assets/quest-hardware.svg" alt="The Hardware Dungeon" width="49%"></a>
+</p>
 
 ## 🎒 Inventory
 
-**🐍 Languages**
-
-<p>
-<img src="https://skillicons.dev/icons?i=py,ts,js,cpp,html,css&perline=12&theme=dark" alt="py,ts,js,cpp,html,css">
-</p>
-
-**🧠 Agents and LLMs**
-
-<p>
-<img src="https://img.shields.io/badge/LangGraph-1c3c3c?style=for-the-badge&logo=langchain&logoColor=white" alt="LangGraph">
-<img src="https://img.shields.io/badge/LangChain-1c3c3c?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain">
-<img src="https://img.shields.io/badge/LlamaIndex-7c3aed?style=for-the-badge" alt="LlamaIndex">
-<img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge" alt="OpenAI">
-<img src="https://img.shields.io/badge/Claude-d97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude">
-<img src="https://img.shields.io/badge/Gemini-4285f4?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini">
-<img src="https://img.shields.io/badge/Groq-f55036?style=for-the-badge" alt="Groq">
-<img src="https://img.shields.io/badge/Hugging%20Face-b8860b?style=for-the-badge&logo=huggingface&logoColor=white" alt="Hugging Face">
-<img src="https://img.shields.io/badge/MCP-333333?style=for-the-badge&logo=modelcontextprotocol&logoColor=white" alt="MCP">
-<img src="https://img.shields.io/badge/Langfuse-0a60b5?style=for-the-badge" alt="Langfuse">
-</p>
-
-**🔎 Retrieval**
-
-<p>
-<img src="https://img.shields.io/badge/ChromaDB-e0592a?style=for-the-badge" alt="ChromaDB">
-<img src="https://img.shields.io/badge/pgvector-4169e1?style=for-the-badge&logo=postgresql&logoColor=white" alt="pgvector">
-<img src="https://img.shields.io/badge/RAG-6d28d9?style=for-the-badge" alt="RAG">
-<img src="https://img.shields.io/badge/Semantic%20Search-0f766e?style=for-the-badge" alt="Semantic Search">
-<img src="https://img.shields.io/badge/LlamaParse-7c3aed?style=for-the-badge" alt="LlamaParse">
-</p>
-
-**🤖 Machine learning, vision and voice**
-
-<p>
-<img src="https://skillicons.dev/icons?i=tensorflow,pytorch,sklearn,opencv&perline=12&theme=dark" alt="tensorflow,pytorch,sklearn,opencv"><br>
-<img src="https://img.shields.io/badge/Keras-d00000?style=for-the-badge&logo=keras&logoColor=white" alt="Keras">
-<img src="https://img.shields.io/badge/LightGBM-2e7d32?style=for-the-badge" alt="LightGBM">
-<img src="https://img.shields.io/badge/XGBoost-1565c0?style=for-the-badge" alt="XGBoost">
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas">
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy">
-<img src="https://img.shields.io/badge/MediaPipe-0097a7?style=for-the-badge&logo=mediapipe&logoColor=white" alt="MediaPipe">
-<img src="https://img.shields.io/badge/YOLO-111f68?style=for-the-badge" alt="YOLO">
-<img src="https://img.shields.io/badge/Whisper-412991?style=for-the-badge" alt="Whisper">
-<img src="https://img.shields.io/badge/ElevenLabs-000000?style=for-the-badge&logo=elevenlabs&logoColor=white" alt="ElevenLabs">
-</p>
-
-**⚙️ Backend and frontend**
-
-<p>
-<img src="https://skillicons.dev/icons?i=fastapi,flask,nodejs,react,nextjs,vite&perline=12&theme=dark" alt="fastapi,flask,nodejs,react,nextjs,vite"><br>
-<img src="https://img.shields.io/badge/n8n-ea4b71?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n">
-<img src="https://img.shields.io/badge/Socket.IO-010101?style=for-the-badge&logo=socketdotio&logoColor=white" alt="Socket.IO">
-<img src="https://img.shields.io/badge/WebSockets-444444?style=for-the-badge" alt="WebSockets">
-<img src="https://img.shields.io/badge/BullMQ-b91c1c?style=for-the-badge" alt="BullMQ">
-<img src="https://img.shields.io/badge/REST%20APIs-2563eb?style=for-the-badge" alt="REST APIs">
-</p>
-
-**🗄️ Databases**
-
-<p>
-<img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,redis,sqlite,supabase&perline=12&theme=dark" alt="postgres,mongodb,mysql,redis,sqlite,supabase">
-</p>
-
-**☁️ Cloud and tools**
-
-<p>
-<img src="https://skillicons.dev/icons?i=aws,azure,docker,vercel,linux,git,github,gitlab,githubactions,vscode,postman,arduino&perline=12&theme=dark" alt="aws,azure,docker,vercel,linux,git,github,gitlab,githubactions,vscode,postman,arduino">
-</p>
+<p align="center"><img src="assets/inventory.svg" alt="Inventory of tools" width="100%"></p>
 
 ## 🐍 The snake is eating my commits
 

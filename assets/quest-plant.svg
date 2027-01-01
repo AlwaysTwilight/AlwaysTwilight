@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="168" viewBox="0 0 440 168" role="img" aria-label="The Plant Doctor: Spots 38 leaf diseases with a CNN">
+<style>text{font-family:Segoe UI,Arial,sans-serif}.t{font-size:19px;font-weight:700;fill:#58a6ff}.d{font-size:15px;fill:#c9d1d9}.g{font-size:12px;fill:#8b949e}.s{font-size:11px;font-weight:700;letter-spacing:.1em}</style>
+<rect x=".5" y=".5" width="439" height="167" rx="12" fill="#0d1117" stroke="#30363d"/><rect x="0" y="18" width="4" height="40" rx="2" fill="#7ee787"/>
+<text x="22" y="40" class="t">The Plant Doctor</text><text x="22" y="74" class="d">Spots 38 leaf diseases</text><text x="22" y="95" class="d">with a CNN</text>
+<text x="22" y="140" font-size="16" fill="#e3b341" letter-spacing="2">★★★<tspan fill="#30363d">★★</tspan></text><text x="130" y="139" class="g">TensorFlow · Keras</text>
+<text x="418" y="139" text-anchor="end" class="s" fill="#7ee787">CLEARED</text>
+</svg>
